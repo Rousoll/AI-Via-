@@ -1,395 +1,71 @@
 <!DOCTYPE html>
-<html lang="en">
-
+<html lang="ar" dir="rtl">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>AI‑Via — Smart Traffic Management</title>
-  <meta name="description"
-    content="AI‑Via is an AI‑powered smart traffic management platform that prioritizes emergency vehicles and optimizes city traffic flow." />
-
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Russo+One&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
-  <link rel="icon" type="image/png" sizes="40x40" href="AI-Via website favicon.png">
-
-<link rel="stylesheet" href="index.css">
-
-  
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>إشارة ترى الشارع</title>
+<meta name="description" content="AI-Via مشروع لإدارة السير بالذكاء الاصطناعي: تعطي الأولوية للطوارئ، ثم للطريق الأكثر ازدحامًا.">
+<meta name="theme-color" content="#1C2043">
+<link rel="icon" type="image/svg+xml" href="img/favicon.svg">
+<link rel="stylesheet" href="brand.css">
+<style>figure{margin:0}figure canvas{width:100%;aspect-ratio:1;border-radius:24px;margin-top:8px}.ctl{display:flex;flex-wrap:wrap;gap:16px;align-items:end}.ctl .grow{flex:1 1 220px}.line3{list-style:none;padding:0;margin:22px 0 0;display:grid;grid-template-columns:repeat(3,1fr);position:relative}.line3::before{content:"";position:absolute;top:8px;inset-inline:0 12%;height:12px;background:var(--mandarin);border-radius:9px}.line3 li{position:relative;padding:42px 0 0;padding-inline-end:26px}.line3 li::before{content:"";position:absolute;top:0;inset-inline-start:0;width:28px;height:28px;border-radius:50%;background:var(--page);border:7px solid var(--navy)}.who{display:grid;grid-template-columns:150px 1fr;gap:26px;align-items:center}.who>*+*{margin-top:0}.who img{border-radius:24px;width:150px;height:150px}.top img.via{height:66px}@media(max-width:700px){.line3{grid-template-columns:1fr;gap:20px}.line3::before{inset-inline:8px auto;width:12px;height:auto;top:8px;bottom:40px}.line3 li{padding:0;padding-inline-start:46px}.who{grid-template-columns:1fr}#demo .two{grid-template-columns:1fr 1fr;gap:10px}#demo h3{font-size:15px;min-height:2.9em}figure canvas{border-radius:16px}}</style>
 </head>
-
-<body>
-  <!-- ======= Header / Navigation ======= -->
-  <header>
-    <div class="container nav">
-      <a href="#" class="brand" aria-label="AI‑Via home">
-        <div class="logo" aria-hidden="true">
-          <!-- Inline logo mark -->
-          <img src="AI-Via Logo 2.png" alt="AI-Via Logo"
-            width="40" height="40" style="display:block" />
-
-        </div>
-        <h1>AI‑Via</h1>
-      </a>
-
-      <nav class="nav-links" aria-label="Primary">
-        <a href="#features">Features</a>
-        <a href="#how">How it works</a>
-        <a href="#impact">Impact</a>
-        <a href="#contact">Contact</a>
-        <a class="btn" href="#demo">Request Demo
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M5 12h14" />
-            <path d="m12 5 7 7-7 7" />
-          </svg>
-        </a>
-        <a href="https://rousoll.github.io/AI-Via/templates/" target="_blank" rel="noopener" class="subtle"
-          style="font-size:.9rem; padding:8px 12px; border-radius:6px; border:1px solid rgba(255,255,255,.1);">
-          Dashboard Preview
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-            stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-            <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6" />
-            <path d="M15 3h6v6" />
-            <path d="M10 14 21 3" />
-          </svg>  
-        </a>
-      </nav>
-
-      <button class="mobile-toggle" aria-label="Open navigation" id="menuBtn">
-        <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"
-          stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <line x1="3" y1="12" x2="21" y2="12" />
-          <line x1="3" y1="6" x2="21" y2="6" />
-          <line x1="3" y1="18" x2="21" y2="18" />
-        </svg>
-      </button>
-    </div>
-  </header>
-
-  <!-- ======= Mobile Drawer ======= -->
-  <div id="drawer" hidden
-    style="position:fixed; inset:60px 0 0 0; background:rgba(7,11,22,.98); border-top:1px solid rgba(255,255,255,.06); z-index:40;">
-    <div class="container" style="display:grid; gap:14px; padding:16px 0;">
-      <a href="#features" class="card">Features</a>
-      <a href="#how" class="card">How it works</a>
-      <a href="#impact" class="card">Impact</a>
-      <a href="#contact" class="card">Contact</a>
-      <a href="#demo" class="btn" style="justify-content:center">Request Demo</a>
-    </div>
+<body data-title-ar="إشارة ترى الشارع" data-title-en="A traffic light that sees the street">
+<header class="head">
+  <div class="wrap">
+    <div class="top"><img class="via" src="img/ai-via-logo.png" width="330" height="170" alt="AI-Via"><button class="btn line" id="lang" type="button" aria-label="Switch to English">EN</button></div>
+    <div class="head-text"><h1><span class="ar">إشارة ترى الشارع</span><span class="en">A traffic light that sees the street</span></h1><p class="sub"><span class="ar">AI-Via مشروع لإدارة السير بالذكاء الاصطناعي: تعطي الأولوية للطوارئ، ثم للطريق الأكثر ازدحامًا.</span><span class="en">AI-Via is a project for AI-run traffic: emergency vehicles first, then the busiest road.</span></p></div>
   </div>
-
-  <!-- ======= Hero ======= -->
-  <section class="hero">
-    <div class="glow-blob blob-a"></div>
-    <div class="glow-blob blob-b"></div>
-
-    <div class="container hero-grid">
-      <div>
-        <div class="eyebrow">
-          <span class="chip">
-            <svg viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
-              <path d="M3 12h4l3 7 4-14 3 7h4" stroke="#c7f9ff" stroke-width="1.7" stroke-linecap="round"
-                stroke-linejoin="round" />
-            </svg>
-            Prioritize Emergency Vehicles
-          </span>
-          <span class="chip">Reduce Congestion</span>
-        </div>
-        <h2>AI‑powered traffic signals that save minutes when they matter most.</h2>
-        <p>AI‑Via uses real-time vision and predictive optimization to monitor traffic, detect and count vehicles, label them for prioritizing emergency vehicles, and optimize overall city traffic flow.</p>
-        <div class="hero-cta">
-          <a href="#demo" class="btn">Get a Glimpse!</a>
-          <a href="#features" class="btn outline">Explore Features</a>
-        </div>
-      </div>
-
-      <div class="hero-card" aria-label="Live system snapshot">
-        <div class="mini-kpis">
-          <div class="kpi">
-            <h3>−28%</h3>
-            <p>Avg. intersection delay</p>
-          </div>
-          <div class="kpi">
-            <h3>+37%</h3>
-            <p>Priority route speed</p>
-          </div>
-          <div class="kpi">
-            <h3>95%</h3>
-            <p>Detection accuracy</p>
-          </div>
-        </div>
-        <div style="height:14px"></div>
-        <div class="card" style="padding:0; overflow:hidden">
-          <svg viewBox="0 0 640 300" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Mock traffic timeline">
-            <defs>
-              <linearGradient id="g1" x1="0" x2="1" y1="0" y2="0">
-                <stop offset="0" stop-color="#00FF88" />
-                <stop offset="1" stop-color="#00E5FF" />
-              </linearGradient>
-            </defs>
-            <rect width="640" height="300" fill="#0b1327" />
-            <g>
-              <polyline points="0,220 80,210 160,190 240,170 320,160 400,145 480,130 560,120 640,110" fill="none"
-                stroke="url(#g1)" stroke-width="4" />
-              <g fill="#00e5ff">
-                <circle cx="240" cy="170" r="5" />
-                <circle cx="400" cy="145" r="5" />
-                <circle cx="560" cy="120" r="5" />
-              </g>
-              <text x="20" y="40" fill="#cfe0ff" font-family="Cairo" font-weight="800">Realtime Congestion Index</text>
-            </g>
-            <g>
-              <rect x="40" y="240" width="560" height="18" rx="9" fill="#0f1a33" stroke="rgba(255,255,255,.06)" />
-              <rect x="40" y="240" width="220" height="18" rx="9" fill="url(#g1)">
-                <animate attributeName="width" values="120;520;220" dur="8s" repeatCount="indefinite" />
-              </rect>
-            </g>
-          </svg>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ======= Marquee ======= -->
-  <div class="marquee" aria-hidden="true">
-    <div class="marquee-track">
-      <span>Computer Vision</span>
-      <span>Reinforcement Learning</span>
-      <span>Edge AI</span>
-      <span>Priority Routing</span>
-      <span>Incident Detection</span>
-      <span>Optimization</span>
-      <span>Predictive Control</span>
-      <span>Smart Signals</span>
-      <span>City‑Scale Analytics</span>
-      <span>Resilience</span>
-      <!-- duplicate for seamless loop -->
-      <span>Computer Vision</span>
-      <span>Reinforcement Learning</span>
-      <span>Edge AI</span>
-      <span>Priority Routing</span>
-      <span>Incident Detection</span>
-      <span>Optimization</span>
-      <span>Predictive Control</span>
-      <span>Smart Signals</span>
-      <span>City‑Scale Analytics</span>
-      <span>Resilience</span>
-    </div>
+</header>
+<main class="wrap">
+<div class="note"><p><b><span class="ar">هذه محاكاة مبسّطة.</span><span class="en">This is a simplified simulation.</span></b> <span class="ar">الأرقام أدناه تُحسب الآن من التقاطع الافتراضي، وليست قياسات من شارع حقيقي.</span><span class="en">The numbers below are computed live from a virtual junction. They are not measurements from a real street.</span></p></div>
+<section class="box" id="demo">
+  <h2><span class="ar">نفس السيارات، إشارتان مختلفتان</span><span class="en">Same cars, two different signals</span></h2>
+  <div class="two">
+    <figure><figcaption><h3><span class="ar">إشارة بوقت ثابت</span><span class="en">Fixed-time signal</span></h3></figcaption><canvas id="c0"></canvas></figure>
+    <figure><figcaption><h3><span class="ar">إشارة AI-Via</span><span class="en">AI-Via signal</span></h3></figcaption><canvas id="c1"></canvas></figure>
   </div>
-
-  <!-- ======= Features ======= -->
-  <section id="features">
-    <div class="container">
-      <div class="section-head">
-        <h3>What AI‑Via Does</h3>
-        <p class="tag">From Camera to Green Light — in Seconds.</p>
-      </div>
-
-      <div class="grid cols-3">
-        <article class="card" data-animate>
-          <div class="icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="#001b26" stroke-width="2" stroke-linecap="round"
-              stroke-linejoin="round">
-              <rect x="3" y="3" width="7" height="7" />
-              <rect x="14" y="3" width="7" height="7" />
-              <rect x="14" y="14" width="7" height="7" />
-              <rect x="3" y="14" width="7" height="7" />
-            </svg>
-          </div>
-          <h4>Realtime Vehicle Detection</h4>
-          <p>Computer Vision models Detect the number of vehicles and labelling them to prioritize the traffic flow!</p>
-          <div class="corner"></div>
-        </article>
-
-        <article class="card" data-animate>
-          <div class="icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="#001b26" stroke-width="2" stroke-linecap="round"
-              stroke-linejoin="round">
-              <path d="M3 12h18" />
-              <path d="M12 3v18" />
-            </svg>
-          </div>
-          <h4>Priority Signal Control</h4>
-          <p>Dynamic phase switching optimizes traffic flow by clearing the routes with the highest vehicle count, while giving top priority to emergency vehicles when detected.</p>
-          <div class="corner"></div>
-        </article>
-
-        <article class="card" data-animate>
-          <div class="icon">
-            <svg viewBox="0 0 24 24" fill="none" stroke="#001b26" stroke-width="2" stroke-linecap="round"
-              stroke-linejoin="round">
-              <path d="M4 14l6 6L20 6" />
-            </svg>
-          </div>
-          <h4>City‑Scale Analytics</h4>
-          <p>Heatmaps, SLA tracking, and event playback help operations teams respond faster and plan better.</p>
-          <div class="corner"></div>
-        </article>
-      </div>
-    </div>
-  </section>
-<!-- ===== How it works ====== -->
-<section id="how">
-  <div class="container">
-    <div class="section-head">
-      <h3>How it works</h3>
-      <p class="tag">Simple integration with existing controllers.</p>
-    </div>
-
-    <div class="timeline-cards">
-      <div class="card timeline-card" data-animate>
-        <div class="step">1</div>
-        <h4>Detect</h4>
-<p>Counting vehicles → Prioritizing the lane with highest traffic → Emergency vehicles override → Dynamic traffic control
-</p>      </div>
-
-      <div class="card timeline-card" data-animate>
-        <div class="step">2</div>
-        <h4>Decide</h4>
-<p>Dynamic phase switching clears routes for lanes with the highest vehicle count, while giving priority to emergency vehicles when detected.</p>
-      </div>
-
-      <div class="card timeline-card" data-animate>
-        <div class="step">3</div>
-        <h4>Act</h4>
-<p>Signal controller receives commands via secure API/IO to dynamically switch lights, clearing routes for high-traffic lanes and giving emergency vehicles first priority.</p>
-      </div>
-
-      <div class="card timeline-card" data-animate>
-        <div class="step">4</div>
-        <h4>Learn</h4>
-<p>Continuous feedback loop monitors traffic and emergency patterns to optimize signal timing for each intersection in real time.</p>
-      </div>
-    </div>
-  </div>
+  <div class="ctl"><div class="grow"><label for="load"><span class="ar">كثافة السير</span><span class="en">Traffic</span>: <span id="loadText"></span></label><input type="range" id="load" min="1" max="5" value="3"></div><div class="row"><button class="btn" id="amb" type="button"><span class="ar">أرسل سيارة إسعاف</span><span class="en">Send an ambulance</span></button><button class="btn line" id="pause" type="button"></button><button class="btn line" id="reset" type="button"><span class="ar">من البداية</span><span class="en">Restart</span></button></div></div>
+  <div class="nums" id="stats"></div>
+  <p id="simSay" style="font-size:18px" aria-live="polite"></p>
 </section>
-
-
-
-  <!-- ======= Impact / Stats ======= -->
-  <section id="impact">
-    <div class="container">
-      <div class="section-head">
-        <h3>Impact from day one</h3>
-        <p class="tag">Measured on pilot deployments.</p>
-      </div>
-      <div class="grid cols-3">
-        <div class="card" data-animate>
-          <h4>−20% to −35%</h4>
-          <p>Reduction in corridor travel time during peak hours.</p>
-        </div>
-        <div class="card" data-animate>
-          <h4>+25% to +40%</h4>
-          <p>Improvement in emergency vehicle throughput.</p>
-        </div>
-        <div class="card" data-animate>
-          <h4>&lt; 250 ms</h4>
-          <p>Typical decision latency from frame to command.</p>
-        </div>
-      </div>
-
-      <div class="cta" style="margin-top:24px" id="demo">
-        <h4>Ready to see AI‑Via in action?</h4>
-        <p>Book a 20‑minute walkthrough of the dashboard, analytics, and a simulated junction.</p>
-        <div>
-          <a class="btn" href="#contact">Request a Demo</a>
-
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- ======= Founder ======= -->
-  <section id="founder">
-    <div class="container">
-      <div class="section-head">
-        <h3>Founder</h3>
-        <p class="tag">Meet the mind behind AI‑Via</p>
-      </div>
-      <div class="card" style="display:flex; align-items:center; gap:32px; flex-wrap:wrap;">
-        <div>
-          <img src="Rousol Sabobeh, Founder of AI-Via.jpeg" Founder Photo"
-            style="width:120px; height:120px; border-radius:50%; object-fit:cover; box-shadow:0 4px 16px rgba(0,229,255,.12)">
-          <div>
-            <h4>Rousol Sabobeh</h4>
-            <p class="muted" style="margin-bottom:10px;">
-              <a href="https://www.linkedin.com/in/rousol-sabobeh" target="_blank" rel="noopener"
-                style="display:inline-flex; align-items:center; gap:6px; color:#00E5FF; font-weight:700;">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#00E5FF" stroke-width="2"
-                  stroke-linecap="round" stroke-linejoin="round">
-                  <rect x="2" y="2" width="20" height="20" rx="4" />
-                  <path d="M8 11v5" />
-                  <circle cx="8" cy="8" r="1" />
-                  <path d="M12 16v-3a2 2 0 0 1 4 0v3" />
-                </svg>
-                LinkedIn
-              </a>
-            </p>
-            <p>An AI & Web Solutions Specialist, I design smart, scalable tools that integrate AI, web development, and
-              digital marketing. I develop CMS-based websites using WordPress, Joomla, and Contentful, and I’m the
-              founder of AI-Via, an AI-powered traffic management system that optimizes flow and prioritizes emergency
-              vehicles. I have also created tools like FinPred, data cleaning scripts, QR code generators, and digital
-              card creators to enhance efficiency and user engagement. With a background in Computer Science and
-              certifications in IoT and Cybersecurity, I am committed to leveraging technology to solve real-world
-              problems.</p>
-          </div>
-        </div>
-      </div>
-  </section>
-
-  <!-- ======= Contact ======= -->
-<section id="contact">
-  <div class="container">
-    <div class="section-head">
-      <h3>Contact</h3>
-      <p class="tag">Let’s talk pilots, integrations, and timelines.</p>
-    </div>
-
-    <div class="grid cols-2">
-      <!-- Tally form embed -->
-      <iframe src="https://tally.so/embed/3y8JdX" width="100%" height="800" frameborder="0" marginheight="0" marginwidth="0" title="AI-Via Contact Form"></iframe>
-
-      <div class="card" data-animate>
-        <h4>Why teams choose AI‑Via</h4>
-        <ul style="margin:.6rem 0 0; padding-left:1.1rem; line-height:1.7">
-          <li>Works with existing controllers and cameras</li>
-          <li>Edge‑first design reduces bandwidth needs</li>
-          <li>Privacy‑first — no PII or plate storage by default</li>
-          <li>City dashboard for planning & reporting</li>
-          <li>Open APIs, exportable event logs</li>
-        </ul>
-      </div>
-    </div>
-  </div>
-</section>
-
-  <!-- ======= Footer ======= -->
-  <footer>
-    <div class="container foot-grid">
-      <div class="foot-brand">
-        <div class="brand" style="gap:.6rem">
-          <div class="logo" aria-hidden="true"></div>
-          <strong>AI‑Via</strong>
-        </div>
-        <p>Smart traffic management that saves minutes when lives depend on it.</p>
-        <p class="subtle">© <span id="year"></span> AI‑Via. All rights reserved.</p>
-      </div>
-      <div>
-        <div class="foot-links">
-          <a href="#features" class="subtle">Features</a>
-          <a href="#how" class="subtle">How it works</a>
-          <a href="#impact" class="subtle">Impact</a>
-          <a href="#contact" class="subtle">Contact</a>
-        </div>
-      </div>
-    </div>
-  </footer>
-
-
-<script src="index.js"></script>
-
+<section style="margin-top:52px"><h2><span class="ar">كيف يعمل؟</span><span class="en">How does it work?</span></h2><ol class="line3">
+  <li><h3><span class="ar">يرى</span><span class="en">It sees</span></h3><p><span class="ar">الكاميرا تعدّ السيارات في كل اتجاه، وتميّز سيارات الطوارئ.</span><span class="en">A camera counts cars in each direction and spots emergency vehicles.</span></p></li>
+  <li><h3><span class="ar">يقرّر</span><span class="en">It decides</span></h3><p><span class="ar">الأولوية للطوارئ، ثم للاتجاه الأكثر ازدحامًا.</span><span class="en">Emergency vehicles go first, then the busiest direction.</span></p></li>
+  <li><h3><span class="ar">ينفّذ</span><span class="en">It acts</span></h3><p><span class="ar">تتغيّر الإشارة حسب الحاجة، بدل وقت ثابت لا يرى الشارع.</span><span class="en">The light changes when needed, instead of on a timer that cannot see the street.</span></p></li></ol></section>
+<section class="box b who" style="margin-top:44px"><img src="Rousol Sabobeh, Founder of AI-Via.jpeg" width="502" height="502" alt="رُسل سبوبه"><div><h2><span class="ar">رُسل سبوبه، مؤسِّسة AI-Via</span><span class="en">Rousol Sabobeh, founder of AI-Via</span></h2><p><span class="ar">AI-Via نظام لإدارة السير بالذكاء الاصطناعي، يحسّن الحركة ويعطي الأولوية لسيارات الطوارئ.</span><span class="en">AI-Via is an AI traffic management system that improves flow and gives emergency vehicles priority.</span></p><div class="row" style="margin-top:16px"><a class="btn" href="https://tally.so/r/3y8JdX" target="_blank" rel="noopener"><span class="ar">تواصل معي</span><span class="en">Get in touch</span></a></div></div></section>
+</main>
+<footer class="foot"><div class="wrap"><span><span class="ar">من تطوير رُسل سبوبه</span><span class="en">Built by Rousol Sabobeh</span></span><span class="row" style="gap:22px"><a href="https://rousoll.github.io/portfolio.io/"><span class="ar">موقعي</span><span class="en">My website</span></a><a href="https://linkedin.com/in/rousol-sabobeh" target="_blank" rel="noopener"><span class="ar">لينكدإن</span><span class="en">LinkedIn</span></a></span></div></footer>
+<script src="brand.js"></script>
+<script src="sim.js"></script>
+<script>
+var world, running = true, last = 0, SPEED = 170, lastAmb = null, sent = 0, still = matchMedia('(prefers-reduced-motion: reduce)').matches;
+function reset(){ world = new World(+$('load').value, 7); for (var i = 0; i < 60; i++) world.tick(); sent = 0; lastAmb = null; paint(); }
+function paintOne(cv, j){
+  var W = cv.clientWidth, k = Math.min(3, devicePixelRatio || 1); if (!W) return; if (cv.width !== Math.round(W * k)) cv.width = cv.height = Math.round(W * k);
+  var x = cv.getContext('2d'), u = cv.width / 100; x.setTransform(u, 0, 0, u, 0, 0); x.fillStyle = '#F4E2DB'; x.fillRect(0, 0, 100, 100); x.fillStyle = '#1C2043'; x.fillRect(38, 0, 24, 100); x.fillRect(0, 38, 100, 24);
+  x.fillStyle = '#F4E2DB'; for (var d = 3; d < 100; d += 8) if (d < 34 || d > 63) { x.fillRect(49.6, d, .8, 4); x.fillRect(d, 49.6, 4, .8); }
+  j.q.forEach(function(q, a){
+    var go = Math.floor(a / 2) === j.phase, col = j.amber && go ? '#F2B632' : go && !j.amber ? '#93A36C' : '#EC6A37';
+    x.save(); x.translate(50, 50); x.rotate([0, Math.PI, Math.PI / 2, -Math.PI / 2][a]);
+    x.fillStyle = col; x.beginPath(); x.arc(-15.5, -15.5, 3, 0, 7); x.fill();
+    q.slice(0, 5).forEach(function(c, i){ var y = -21 - i * 6.6; x.fillStyle = c.e ? '#fff' : '#F4E2DB'; x.beginPath(); x.roundRect(-9, y, 6, 5.4, 1.4); x.fill(); if (c.e) { x.fillStyle = '#C8321E'; x.fillRect(-6.6, y + 1, 1.2, 3.4); x.fillRect(-7.7, y + 2.1, 3.4, 1.2); } }); x.restore();
+    if (q.length > 5) { var p = [[29, 6], [71, 96], [94, 31], [6, 72]][a]; x.fillStyle = '#1C2043'; x.font = '600 6px Readex'; x.textAlign = 'center'; x.fillText('+' + N(q.length - 5), p[0], p[1]); }
+  });
+}
+function paint(){
+  paintOne($('c0'), world.j[0]); paintOne($('c1'), world.j[1]); var n = world.now, a = world.j.map(function(j){ return j.average(n); }), s = T(' ث', ' s');
+  $('stats').innerHTML = [[N(a[0], 0) + s, T('متوسط الانتظار، وقت ثابت', 'Average wait, fixed time')], [N(a[1], 0) + s, T('متوسط الانتظار، AI-Via', 'Average wait, AI-Via')]].concat(sent ? world.j.map(function(j, i){ return [j.eDone ? N(j.eWait / j.eDone, 0) + s : T('ينتظر', 'Waiting'), i ? T('انتظار الإسعاف، AI-Via', 'Ambulance wait, AI-Via') : T('انتظار الإسعاف، وقت ثابت', 'Ambulance wait, fixed time')]; }) : []).map(function(q){ return '<div><b>' + q[0] + '</b><span>' + q[1] + '</span></div>'; }).join('');
+}
+function words(){ $('loadText').textContent = [T('خفيفة', 'light'), T('عادية', 'normal'), T('متوسطة', 'medium'), T('مزدحمة', 'busy'), T('مزدحمة جدًا', 'very busy')][$('load').value - 1]; $('pause').textContent = running ? T('إيقاف', 'Pause') : T('تشغيل', 'Play'); say(); if (world) paint(); }
+function say(){ $('simSay').textContent = lastAmb ? T('سيارة الإسعاف وصلت من الطريق ' + ['الشمالي', 'الجنوبي', 'الشرقي', 'الغربي'][lastAmb.arm] + '. راقب أي إشارة تفتح لها أولًا.', 'The ambulance arrived from the ' + ['north', 'south', 'east', 'west'][lastAmb.arm] + '. Watch which signal opens first.') : T('اضغط «أرسل سيارة إسعاف» وشاهد الفرق.', 'Press “Send an ambulance” and watch the difference.'); }
+$('amb').addEventListener('click', function(){ var arm = Math.floor(Math.random() * 4); world.add(arm, true); sent++; lastAmb = {arm: arm}; if (!running) { running = true; } words(); });
+$('pause').addEventListener('click', function(){ running = !running; words(); });
+$('reset').addEventListener('click', function(){ reset(); words(); }); $('load').addEventListener('input', function(){ world.load = +this.value; words(); });
+if (still) running = false;
+reset(); langHooks.push(words); startLang();
+requestAnimationFrame(function loop(t){ if (running && !document.hidden && t - last > SPEED) { last = t; world.tick(); paint(); } requestAnimationFrame(loop); });
+window.addEventListener('resize', paint); document.fonts.ready.then(paint);
+</script>
 </body>
-
 </html>
